@@ -24,6 +24,7 @@ from datetime import date, timedelta
 from urllib.error import URLError
 from tabula import read_pdf
 from docx import Document
+from curl_cffi import requests  #drop-in replacement for standard requests (curl_cffi impersonates Chrome's exact TLS fingerprint and HTTP/2 headers, which bypasses almost all 403 blocks while keeping your code fast)
 
 print("######################################################################################################################")
 print("ECOICOP v2")
@@ -56,6 +57,13 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
 
+#curl_cffi
+response_00 = requests.get(url, impersonate = "chrome120") 
+print(response_00)
+
+response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+print(response_22)
+
 #================================================================================================================================
 # 1.2. Alphamega
 #================================================================================================================================
@@ -82,6 +90,13 @@ print(response_3)
 with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
+
+#curl_cffi
+response_00 = requests.get(url, impersonate = "chrome120") 
+print(response_00)
+
+response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+print(response_22)
 
 #================================================================================================================================
 # 1.3. METRO
@@ -110,6 +125,13 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
 
+#curl_cffi
+response_00 = requests.get(url, impersonate = "chrome120") 
+print(response_00)
+
+response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+print(response_22)
+
 #================================================================================================================================
 # 2. Stephanis
 #================================================================================================================================
@@ -136,6 +158,13 @@ print(response_3)
 with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
+
+#curl_cffi
+response_00 = requests.get(url, impersonate = "chrome120") 
+print(response_00)
+
+response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+print(response_22)
 
 #================================================================================================================================
 # 3. Vangelis Tavern
@@ -164,6 +193,13 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
 
+#curl_cffi
+response_00 = requests.get(url, impersonate = "chrome120") 
+print(response_00)
+
+response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+print(response_22)
+
 #================================================================================================================================
 # 4. Moto Race
 #================================================================================================================================
@@ -190,6 +226,13 @@ print(response_3)
 with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
+
+#curl_cffi
+response_00 = requests.get(url, impersonate = "chrome120") 
+print(response_00)
+
+response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+print(response_22)
 
 #================================================================================================================================
 # 5. Famous Sports
@@ -218,6 +261,13 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
 
+#curl_cffi
+response_00 = requests.get(url, impersonate = "chrome120") 
+print(response_00)
+
+response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+print(response_22)
+
 #================================================================================================================================
 # 6. Constantinou Jewels
 #================================================================================================================================
@@ -244,6 +294,13 @@ print(response_3)
 with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
+
+#curl_cffi
+response_00 = requests.get(url, impersonate = "chrome120") 
+print(response_00)
+
+response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+print(response_22)
 
 #================================================================================================================================
 # 7. Remedy
@@ -272,6 +329,13 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
 
+#curl_cffi
+response_00 = requests.get(url, impersonate = "chrome120") 
+print(response_00)
+
+response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+print(response_22)
+
 #================================================================================================================================
 # 8. Parga
 #================================================================================================================================
@@ -298,6 +362,13 @@ print(response_3)
 with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
+
+#curl_cffi
+response_00 = requests.get(url, impersonate = "chrome120") 
+print(response_00)
+
+response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+print(response_22)
 
 #================================================================================================================================
 # 9. Intercity Buses
@@ -326,29 +397,12 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url1)
 print(response_4)
 
-print("Intercity Buses: https://intercity-buses.com/en/niclarnew/")
-url2 = "https://intercity-buses.com/en/niclarnew/"
+#curl_cffi
+response_00 = requests.get(url, impersonate = "chrome120") 
+print(response_00)
 
-## without headers 
-response_0 = requests.get(url2)
-print(response_0)
-
-## with headers 
-header_1 = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36',}
-response_1 = requests.get(url2, headers = header_1)
-print(response_1)
-
-header_2 = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36'}
-response_2 = requests.get(url2, headers = header_2)
-print(response_2)
-
-header_3 = {"User-Agent": "Mozilla/5.0"}
-response_3 = requests.get(url2, headers = header_3)
-print(response_3)
-
-with httpx.Client(headers = header_3) as client:
-    response_4 = client.get(url2)
-print(response_4)
+response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+print(response_22)
 
 #================================================================================================================================
 # 10.1. EOA Nicosia (https://ndlgo.org.cy/)
@@ -401,6 +455,13 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url2)
 print(response_4)
 
+#curl_cffi
+response_00 = requests.get(url, impersonate = "chrome120") 
+print(response_00)
+
+response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+print(response_22)
+
 #================================================================================================================================
 # 10.2. EOA Larnaca (https://eoal.org.cy/)
 #================================================================================================================================
@@ -452,6 +513,13 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url2)
 print(response_4)
 
+#curl_cffi
+response_00 = requests.get(url, impersonate = "chrome120") 
+print(response_00)
+
+response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+print(response_22)
+
 #================================================================================================================================
 # 10.3. EOA Limassol (https://eoalemesos.org.cy/)
 #================================================================================================================================
@@ -478,6 +546,13 @@ print(response_3)
 with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url1)
 print(response_4)
+
+#curl_cffi
+response_00 = requests.get(url, impersonate = "chrome120") 
+print(response_00)
+
+response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+print(response_22)
 
 #################################################################################################################################
 # A.1. Brilliance Jewellery
@@ -506,6 +581,13 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
 
+#curl_cffi
+response_00 = requests.get(url, impersonate = "chrome120") 
+print(response_00)
+
+response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+print(response_22)
+
 #################################################################################################################################
 # A.2. Procopiou Medishop
 #################################################################################################################################
@@ -532,6 +614,13 @@ print(response_3)
 with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
+
+#curl_cffi
+response_00 = requests.get(url, impersonate = "chrome120") 
+print(response_00)
+
+response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+print(response_22)
 
 """
 #================================================================================================================================
@@ -560,6 +649,13 @@ print(response_3)
 with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
+
+#curl_cffi
+response_00 = requests.get(url, impersonate = "chrome120") 
+print(response_00)
+
+response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+print(response_22)
 
 '''
 ### *Wolt*
