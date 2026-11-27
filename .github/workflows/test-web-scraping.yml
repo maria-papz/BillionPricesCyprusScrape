@@ -19,7 +19,7 @@ on:
  
 jobs:
   getdataandrefreshmap:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     steps:
       # It checks out the latest content of your repository
       - name: Checkout repo content
@@ -29,7 +29,7 @@ jobs:
       - name: Setup python
         uses: actions/setup-python@v5
         with:
-          python-version: 3.9 #install the python needed
+          python-version: 3.11 #install the python needed
       - name: Upgrade pip
         run: pip install --upgrade pip
       # Installs the required Python dependencies
