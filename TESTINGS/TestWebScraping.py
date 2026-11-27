@@ -14,6 +14,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pdfplumber
 import httpx
+import curl_cffi #curl_cffi impersonates Chrome's exact TLS fingerprint and HTTP/2 headers, which bypasses almost all 403 blocks while keeping your code fast
 
 from ast import Try
 from lxml import html, etree
@@ -24,7 +25,7 @@ from datetime import date, timedelta
 from urllib.error import URLError
 from tabula import read_pdf
 from docx import Document
-from curl_cffi import requests  #drop-in replacement for standard requests (curl_cffi impersonates Chrome's exact TLS fingerprint and HTTP/2 headers, which bypasses almost all 403 blocks while keeping your code fast)
+from curl_cffi import requests  #drop-in replacement for standard requests
 
 print("######################################################################################################################")
 print("ECOICOP v2")
