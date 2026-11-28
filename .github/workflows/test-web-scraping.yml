@@ -9,7 +9,7 @@ run-name: Test web scraping
 # Function to schedule the time (UTC), day, month, and year of the workflow process
 on:
  schedule:
-   - cron: "01 15 * * 1-6" #UTC time and weekday (0=Sunday,...,6=Saturday) 
+   - cron: "06 20 * * 0-6" #UTC time and weekday (0=Sunday,...,6=Saturday) 
 
 #on:
 #  pull_request:
@@ -51,6 +51,17 @@ jobs:
           git status
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add .
-          git commit -m "test scraping completed"
-          git push origin HEAD:main
+          #git add .
+          #git commit -m "test scraping completed"
+          #git push origin HEAD:main
+
+      - name: Commit and push changes
+        run: |
+          git add -A
+      
+          if ! git diff --cached --quiet; then
+              git commit -m "test scraping completed"
+              git push origin HEAD:main
+          else
+              echo "No changes to commit."
+          fi
