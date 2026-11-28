@@ -25,7 +25,7 @@ from datetime import date, timedelta
 from urllib.error import URLError
 from tabula import read_pdf
 from docx import Document
-from curl_cffi import requests  #drop-in replacement for standard requests
+from curl_cffi import requests as curl_requests #drop-in replacement for standard requests
 
 print("######################################################################################################################")
 print("ECOICOP v2")
@@ -58,11 +58,11 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
 
-#curl_cffi
-response_00 = requests.get(url, impersonate = "chrome120") 
+print("curl_cffi impersonation")
+response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
-response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
 
 #================================================================================================================================
@@ -92,11 +92,11 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
 
-#curl_cffi
-response_00 = requests.get(url, impersonate = "chrome120") 
+print("curl_cffi impersonation")
+response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
-response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
 
 #================================================================================================================================
@@ -126,11 +126,11 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
 
-#curl_cffi
-response_00 = requests.get(url, impersonate = "chrome120") 
+print("curl_cffi impersonation")
+response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
-response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
 
 #================================================================================================================================
@@ -160,11 +160,11 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
 
-#curl_cffi
-response_00 = requests.get(url, impersonate = "chrome120") 
+print("curl_cffi impersonation")
+response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
-response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
 
 #================================================================================================================================
@@ -194,11 +194,11 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
 
-#curl_cffi
-response_00 = requests.get(url, impersonate = "chrome120") 
+print("curl_cffi impersonation")
+response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
-response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
 
 #================================================================================================================================
@@ -228,11 +228,11 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
 
-#curl_cffi
-response_00 = requests.get(url, impersonate = "chrome120") 
+print("curl_cffi impersonation")
+response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
-response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
 
 #================================================================================================================================
@@ -262,11 +262,11 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
 
-#curl_cffi
-response_00 = requests.get(url, impersonate = "chrome120") 
+print("curl_cffi impersonation")
+response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
-response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
 
 #================================================================================================================================
@@ -296,11 +296,11 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
 
-#curl_cffi
-response_00 = requests.get(url, impersonate = "chrome120") 
+print("curl_cffi impersonation")
+response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
-response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
 
 #================================================================================================================================
@@ -330,11 +330,11 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
 
-#curl_cffi
-response_00 = requests.get(url, impersonate = "chrome120") 
+print("curl_cffi impersonation")
+response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
-response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
 
 #================================================================================================================================
@@ -364,11 +364,11 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
 
-#curl_cffi
-response_00 = requests.get(url, impersonate = "chrome120") 
+print("curl_cffi impersonation")
+response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
-response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
 
 #================================================================================================================================
@@ -398,11 +398,11 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url1)
 print(response_4)
 
-#curl_cffi
-response_00 = requests.get(url, impersonate = "chrome120") 
+print("curl_cffi impersonation")
+response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
-response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
 
 #================================================================================================================================
@@ -432,6 +432,13 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url1)
 print(response_4)
 
+print("curl_cffi impersonation")
+response_00 = curl_requests.get(url, impersonate = "chrome120") 
+print(response_00)
+
+response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
+print(response_22)
+
 print("Sewerage EOA Nicosia")
 url2 = "https://ndlgo.org.cy/sewage/sewer-fees/"
 
@@ -456,11 +463,11 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url2)
 print(response_4)
 
-#curl_cffi
-response_00 = requests.get(url, impersonate = "chrome120") 
+print("curl_cffi impersonation")
+response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
-response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
 
 #================================================================================================================================
@@ -490,6 +497,13 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url1)
 print(response_4)
 
+print("curl_cffi impersonation")
+response_00 = curl_requests.get(url, impersonate = "chrome120") 
+print(response_00)
+
+response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
+print(response_22)
+
 print("Sewerage EOA Larnaca")
 url2 = "https://eoal.org.cy/exypiretisi/teli/apocheteftika-teli/"
 
@@ -514,11 +528,11 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url2)
 print(response_4)
 
-#curl_cffi
-response_00 = requests.get(url, impersonate = "chrome120") 
+print("curl_cffi impersonation")
+response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
-response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
 
 #================================================================================================================================
@@ -548,11 +562,11 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url1)
 print(response_4)
 
-#curl_cffi
-response_00 = requests.get(url, impersonate = "chrome120") 
+print("curl_cffi impersonation")
+response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
-response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
 
 #################################################################################################################################
@@ -582,11 +596,11 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
 
-#curl_cffi
-response_00 = requests.get(url, impersonate = "chrome120") 
+print("curl_cffi impersonation")
+response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
-response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
 
 #################################################################################################################################
@@ -616,11 +630,11 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
 
-#curl_cffi
-response_00 = requests.get(url, impersonate = "chrome120") 
+print("curl_cffi impersonation")
+response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
-response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
 
 """
@@ -651,11 +665,11 @@ with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
 
-#curl_cffi
-response_00 = requests.get(url, impersonate = "chrome120") 
+print("curl_cffi impersonation")
+response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
-response_22 = requests.get(url, headers = header_2, impersonate = "chrome120")
+response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
 
 '''
@@ -727,4 +741,11 @@ print(response_3)
 with httpx.Client(headers = header_3) as client:
     response_4 = client.get(url)
 print(response_4)
+
+print("curl_cffi impersonation")
+response_00 = curl_requests.get(url, impersonate = "chrome120") 
+print(response_00)
+
+response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
+print(response_22)
 """
