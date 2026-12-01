@@ -34,6 +34,7 @@ print("#########################################################################
 #================================================================================================================================
 # 1.1. SupermarketCy
 #================================================================================================================================
+print("----------------------------------------------------------------------------------------------------------------------")
 print("SupermarketCy")
 url = "https://www.supermarketcy.com.cy/sifounas-frantzolakia-stroggyla-4tem"
 
@@ -54,20 +55,27 @@ header_3 = {"User-Agent": "Mozilla/5.0"}
 response_3 = requests.get(url, headers = header_3)
 print(response_3)
 
-with httpx.Client(headers = header_3) as client:
-    response_4 = client.get(url)
-print(response_4)
+#with httpx.Client(headers = header_3) as client:
+#    response_4 = client.get(url)
+#print(response_4)
 
 print("curl_cffi impersonation")
 response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
+response_11 = curl_requests.get(url, headers = header_1, impersonate = "chrome120")
+print(response_11)
+
 response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
+
+response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
+print(response_33)
 
 #================================================================================================================================
 # 1.2. Alphamega
 #================================================================================================================================
+print("----------------------------------------------------------------------------------------------------------------------")
 print("Alphamega")
 url = "https://www.alphamega.com.cy/en/groceries/chilled/yoghurt-desserts/plain-yoghurt/zita-super-strained-yoghurt-light-1-kg"
 
@@ -88,20 +96,27 @@ header_3 = {"User-Agent": "Mozilla/5.0"}
 response_3 = requests.get(url, headers = header_3)
 print(response_3)
 
-with httpx.Client(headers = header_3) as client:
-    response_4 = client.get(url)
-print(response_4)
+#with httpx.Client(headers = header_3) as client:
+#    response_4 = client.get(url)
+#print(response_4)
 
 print("curl_cffi impersonation")
 response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
+response_11 = curl_requests.get(url, headers = header_1, impersonate = "chrome120")
+print(response_11)
+
 response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
+
+response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
+print(response_33)
 
 #================================================================================================================================
 # 1.3. METRO
 #================================================================================================================================
+print("----------------------------------------------------------------------------------------------------------------------")
 print("METRO - Wolt")
 url = "https://wolt.com/en/cyp/nicosia/venue/metro-express-aglantzia/saint-nicholas-natural-mineral-water-6x1-5l-itemid-b2b74d4d98d5c3e2ecf859b9"
 
@@ -122,20 +137,27 @@ header_3 = {"User-Agent": "Mozilla/5.0"}
 response_3 = requests.get(url, headers = header_3)
 print(response_3)
 
-with httpx.Client(headers = header_3) as client:
-    response_4 = client.get(url)
-print(response_4)
+#with httpx.Client(headers = header_3) as client:
+#    response_4 = client.get(url)
+#print(response_4)
 
 print("curl_cffi impersonation")
 response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
+response_11 = curl_requests.get(url, headers = header_1, impersonate = "chrome120")
+print(response_11)
+
 response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
+
+response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
+print(response_33)
 
 #================================================================================================================================
 # 2. Stephanis
 #================================================================================================================================
+print("----------------------------------------------------------------------------------------------------------------------")
 print("Stephanis")
 url = "https://www.stephanis.com.cy/en/products/396845"
 
@@ -156,20 +178,27 @@ header_3 = {"User-Agent": "Mozilla/5.0"}
 response_3 = requests.get(url, headers = header_3)
 print(response_3)
 
-with httpx.Client(headers = header_3) as client:
-    response_4 = client.get(url)
-print(response_4)
+#with httpx.Client(headers = header_3) as client:
+#    response_4 = client.get(url)
+#print(response_4)
 
 print("curl_cffi impersonation")
 response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
+response_11 = curl_requests.get(url, headers = header_1, impersonate = "chrome120")
+print(response_11)
+
 response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
+
+response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
+print(response_33)
 
 #================================================================================================================================
 # 3. Vangelis Tavern
 #================================================================================================================================
+print("----------------------------------------------------------------------------------------------------------------------")
 print("Vangelis Tavern")
 url = "https://vangelistavern.com/el/"
 
@@ -190,20 +219,27 @@ header_3 = {"User-Agent": "Mozilla/5.0"}
 response_3 = requests.get(url, headers = header_3)
 print(response_3)
 
-with httpx.Client(headers = header_3) as client:
-    response_4 = client.get(url)
-print(response_4)
+#with httpx.Client(headers = header_3) as client:
+#    response_4 = client.get(url)
+#print(response_4)
 
 print("curl_cffi impersonation")
 response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
+response_11 = curl_requests.get(url, headers = header_1, impersonate = "chrome120")
+print(response_11)
+
 response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
+
+response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
+print(response_33)
 
 #================================================================================================================================
 # 4. Moto Race
 #================================================================================================================================
+print("----------------------------------------------------------------------------------------------------------------------")
 print("Moto Race")
 url = "https://www.motorace.com.cy/ktm-sx-e-1-20-factory-edition.html"
 
@@ -224,20 +260,27 @@ header_3 = {"User-Agent": "Mozilla/5.0"}
 response_3 = requests.get(url, headers = header_3)
 print(response_3)
 
-with httpx.Client(headers = header_3) as client:
-    response_4 = client.get(url)
-print(response_4)
+#with httpx.Client(headers = header_3) as client:
+#    response_4 = client.get(url)
+#print(response_4)
 
 print("curl_cffi impersonation")
 response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
+response_11 = curl_requests.get(url, headers = header_1, impersonate = "chrome120")
+print(response_11)
+
 response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
+
+response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
+print(response_33)
 
 #================================================================================================================================
 # 5. Famous Sports
 #================================================================================================================================
+print("----------------------------------------------------------------------------------------------------------------------")
 print("Famous Sports")
 url = "https://www.famousports.com/en/products/adidas-mens-kit-small-logo-t-shirt-kx1284?option_variant_id=19726"
 
@@ -258,20 +301,27 @@ header_3 = {"User-Agent": "Mozilla/5.0"}
 response_3 = requests.get(url, headers = header_3)
 print(response_3)
 
-with httpx.Client(headers = header_3) as client:
-    response_4 = client.get(url)
-print(response_4)
+#with httpx.Client(headers = header_3) as client:
+#    response_4 = client.get(url)
+#print(response_4)
 
 print("curl_cffi impersonation")
 response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
+response_11 = curl_requests.get(url, headers = header_1, impersonate = "chrome120")
+print(response_11)
+
 response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
+
+response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
+print(response_33)
 
 #================================================================================================================================
 # 6. Constantinou Jewels
 #================================================================================================================================
+print("----------------------------------------------------------------------------------------------------------------------")
 print("Constantinou Jewels")
 url = "https://constantinou-jewels.com/en/shop-2/jewellery/women/female-trifuren-cross/"
 
@@ -292,20 +342,27 @@ header_3 = {"User-Agent": "Mozilla/5.0"}
 response_3 = requests.get(url, headers = header_3)
 print(response_3)
 
-with httpx.Client(headers = header_3) as client:
-    response_4 = client.get(url)
-print(response_4)
+#with httpx.Client(headers = header_3) as client:
+#    response_4 = client.get(url)
+#print(response_4)
 
 print("curl_cffi impersonation")
 response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
+response_11 = curl_requests.get(url, headers = header_1, impersonate = "chrome120")
+print(response_11)
+
 response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
+
+response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
+print(response_33)
 
 #================================================================================================================================
 # 7. Remedy
 #================================================================================================================================
+print("----------------------------------------------------------------------------------------------------------------------")
 print("Remedy")
 url = "https://remedy.com.cy/product/tonimer-normal-spray-125ml/"
 
@@ -326,20 +383,27 @@ header_3 = {"User-Agent": "Mozilla/5.0"}
 response_3 = requests.get(url, headers = header_3)
 print(response_3)
 
-with httpx.Client(headers = header_3) as client:
-    response_4 = client.get(url)
-print(response_4)
+#with httpx.Client(headers = header_3) as client:
+#    response_4 = client.get(url)
+#print(response_4)
 
 print("curl_cffi impersonation")
 response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
+response_11 = curl_requests.get(url, headers = header_1, impersonate = "chrome120")
+print(response_11)
+
 response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
+
+response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
+print(response_33)
 
 #================================================================================================================================
 # 8. Parga
 #================================================================================================================================
+print("----------------------------------------------------------------------------------------------------------------------")
 print("Parga")
 url = "https://www.parga.com.cy/el/grafiki-uli-analosima/-mixaniko-moluvi-05-lila-xroma-114446#sthash.QQDkSC0Z.83AJ7kBx.dpbs"
 
@@ -360,20 +424,27 @@ header_3 = {"User-Agent": "Mozilla/5.0"}
 response_3 = requests.get(url, headers = header_3)
 print(response_3)
 
-with httpx.Client(headers = header_3) as client:
-    response_4 = client.get(url)
-print(response_4)
+#with httpx.Client(headers = header_3) as client:
+#    response_4 = client.get(url)
+#print(response_4)
 
 print("curl_cffi impersonation")
 response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
+response_11 = curl_requests.get(url, headers = header_1, impersonate = "chrome120")
+print(response_11)
+
 response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
+
+response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
+print(response_33)
 
 #================================================================================================================================
 # 9. Intercity Buses
 #================================================================================================================================
+print("----------------------------------------------------------------------------------------------------------------------")
 print("Intercity Buses: https://intercity-buses.com/ticket-prices-2/")
 url1 = "https://intercity-buses.com/ticket-prices-2/"
 
@@ -394,20 +465,27 @@ header_3 = {"User-Agent": "Mozilla/5.0"}
 response_3 = requests.get(url1, headers = header_3)
 print(response_3)
 
-with httpx.Client(headers = header_3) as client:
-    response_4 = client.get(url1)
-print(response_4)
+#with httpx.Client(headers = header_3) as client:
+#    response_4 = client.get(url)
+#print(response_4)
 
 print("curl_cffi impersonation")
 response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
+response_11 = curl_requests.get(url, headers = header_1, impersonate = "chrome120")
+print(response_11)
+
 response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
+
+response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
+print(response_33)
 
 #================================================================================================================================
 # 10.1. EOA Nicosia (https://ndlgo.org.cy/)
 #================================================================================================================================
+print("----------------------------------------------------------------------------------------------------------------------")
 print("Water EOA Nicosia")
 url1 = "https://ndlgo.org.cy/water-supply/water-fees-wbn/"
 
@@ -428,17 +506,23 @@ header_3 = {"User-Agent": "Mozilla/5.0"}
 response_3 = requests.get(url1, headers = header_3)
 print(response_3)
 
-with httpx.Client(headers = header_3) as client:
-    response_4 = client.get(url1)
-print(response_4)
+#with httpx.Client(headers = header_3) as client:
+#    response_4 = client.get(url)
+#print(response_4)
 
 print("curl_cffi impersonation")
 response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
+response_11 = curl_requests.get(url, headers = header_1, impersonate = "chrome120")
+print(response_11)
+
 response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
 
+response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
+print(response_33)
+print("----------------------------------------------------------------------------------------------------------------------")
 print("Sewerage EOA Nicosia")
 url2 = "https://ndlgo.org.cy/sewage/sewer-fees/"
 
@@ -459,20 +543,27 @@ header_3 = {"User-Agent": "Mozilla/5.0"}
 response_3 = requests.get(url2, headers = header_3)
 print(response_3)
 
-with httpx.Client(headers = header_3) as client:
-    response_4 = client.get(url2)
-print(response_4)
+#with httpx.Client(headers = header_3) as client:
+#    response_4 = client.get(url)
+#print(response_4)
 
 print("curl_cffi impersonation")
 response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
+response_11 = curl_requests.get(url, headers = header_1, impersonate = "chrome120")
+print(response_11)
+
 response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
+
+response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
+print(response_33)
 
 #================================================================================================================================
 # 10.2. EOA Larnaca (https://eoal.org.cy/)
 #================================================================================================================================
+print("----------------------------------------------------------------------------------------------------------------------")
 print("Water EOA Larnaca")
 url1 = "https://eoal.org.cy/exypiretisi/teli/teli-chrisis-nerou/"
 
@@ -493,17 +584,24 @@ header_3 = {"User-Agent": "Mozilla/5.0"}
 response_3 = requests.get(url1, headers = header_3)
 print(response_3)
 
-with httpx.Client(headers = header_3) as client:
-    response_4 = client.get(url1)
-print(response_4)
+#with httpx.Client(headers = header_3) as client:
+#    response_4 = client.get(url)
+#print(response_4)
 
 print("curl_cffi impersonation")
 response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
+response_11 = curl_requests.get(url, headers = header_1, impersonate = "chrome120")
+print(response_11)
+
 response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
 
+response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
+print(response_33)
+
+print("----------------------------------------------------------------------------------------------------------------------")
 print("Sewerage EOA Larnaca")
 url2 = "https://eoal.org.cy/exypiretisi/teli/apocheteftika-teli/"
 
@@ -524,20 +622,27 @@ header_3 = {"User-Agent": "Mozilla/5.0"}
 response_3 = requests.get(url2, headers = header_3)
 print(response_3)
 
-with httpx.Client(headers = header_3) as client:
-    response_4 = client.get(url2)
-print(response_4)
+#with httpx.Client(headers = header_3) as client:
+#    response_4 = client.get(url)
+#print(response_4)
 
 print("curl_cffi impersonation")
 response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
+response_11 = curl_requests.get(url, headers = header_1, impersonate = "chrome120")
+print(response_11)
+
 response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
+
+response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
+print(response_33)
 
 #================================================================================================================================
 # 10.3. EOA Limassol (https://eoalemesos.org.cy/)
 #================================================================================================================================
+print("----------------------------------------------------------------------------------------------------------------------")
 print("Water & Sewerage EOA Limassol")
 url1 = "https://eoalemesos.org.cy/el/fees"
 
@@ -558,20 +663,27 @@ header_3 = {"User-Agent": "Mozilla/5.0"}
 response_3 = requests.get(url1, headers = header_3)
 print(response_3)
 
-with httpx.Client(headers = header_3) as client:
-    response_4 = client.get(url1)
-print(response_4)
+#with httpx.Client(headers = header_3) as client:
+#    response_4 = client.get(url)
+#print(response_4)
 
 print("curl_cffi impersonation")
 response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
+response_11 = curl_requests.get(url, headers = header_1, impersonate = "chrome120")
+print(response_11)
+
 response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
+
+response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
+print(response_33)
 
 #################################################################################################################################
 # A.1. Brilliance Jewellery
 #################################################################################################################################
+print("----------------------------------------------------------------------------------------------------------------------")
 print("Brilliance Jewellery")
 url = "https://brilliancejewellery.com.cy/product/stainless-steel-vancleef-bracelet-10/"
 
@@ -592,20 +704,27 @@ header_3 = {"User-Agent": "Mozilla/5.0"}
 response_3 = requests.get(url, headers = header_3)
 print(response_3)
 
-with httpx.Client(headers = header_3) as client:
-    response_4 = client.get(url)
-print(response_4)
+#with httpx.Client(headers = header_3) as client:
+#    response_4 = client.get(url)
+#print(response_4)
 
 print("curl_cffi impersonation")
 response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
+response_11 = curl_requests.get(url, headers = header_1, impersonate = "chrome120")
+print(response_11)
+
 response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
+
+response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
+print(response_33)
 
 #################################################################################################################################
 # A.2. Procopiou Medishop
 #################################################################################################################################
+print("----------------------------------------------------------------------------------------------------------------------")
 print("Procopiou Medishop")
 url = "https://www.procopioumedishop.com/product/nebuliser-gem"
 
@@ -626,21 +745,29 @@ header_3 = {"User-Agent": "Mozilla/5.0"}
 response_3 = requests.get(url, headers = header_3)
 print(response_3)
 
-with httpx.Client(headers = header_3) as client:
-    response_4 = client.get(url)
-print(response_4)
+#with httpx.Client(headers = header_3) as client:
+#    response_4 = client.get(url)
+#print(response_4)
 
 print("curl_cffi impersonation")
 response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
+response_11 = curl_requests.get(url, headers = header_1, impersonate = "chrome120")
+print(response_11)
+
 response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
+print(response_22)
+
+response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
+print(response_33)quests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
 
 """
 #================================================================================================================================
 # Wolt
 #================================================================================================================================
+print("----------------------------------------------------------------------------------------------------------------------")
 print("Wolt")
 url = "https://wolt.com/en/cyp/nicosia/restaurant/kfc-aglantzia/twister-itemid-692eae75bc0a1e597836f510"
 
@@ -661,16 +788,22 @@ header_3 = {"User-Agent": "Mozilla/5.0"}
 response_3 = requests.get(url, headers = header_3)
 print(response_3)
 
-with httpx.Client(headers = header_3) as client:
-    response_4 = client.get(url)
-print(response_4)
+#with httpx.Client(headers = header_3) as client:
+#    response_4 = client.get(url)
+#print(response_4)
 
 print("curl_cffi impersonation")
 response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
+response_11 = curl_requests.get(url, headers = header_1, impersonate = "chrome120")
+print(response_11)
+
 response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
+
+response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
+print(response_33)
 
 '''
 ### *Wolt*
@@ -718,6 +851,7 @@ if html_content:
 #================================================================================================================================
 # Larnaca Driving School
 #================================================================================================================================
+print("----------------------------------------------------------------------------------------------------------------------")
 print("Larnaca Driving School")
 url = "https://larnacadrivingschool.com/el/"
 
@@ -738,14 +872,20 @@ header_3 = {"User-Agent": "Mozilla/5.0"}
 response_3 = requests.get(url, headers = header_3)
 print(response_3)
 
-with httpx.Client(headers = header_3) as client:
-    response_4 = client.get(url)
-print(response_4)
+#with httpx.Client(headers = header_3) as client:
+#    response_4 = client.get(url)
+#print(response_4)
 
 print("curl_cffi impersonation")
 response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
+response_11 = curl_requests.get(url, headers = header_1, impersonate = "chrome120")
+print(response_11)
+
 response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
+
+response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
+print(response_33)
 """
