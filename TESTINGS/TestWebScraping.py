@@ -760,8 +760,7 @@ response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome12
 print(response_22)
 
 response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
-print(response_33)quests.get(url, headers = header_2, impersonate = "chrome120")
-print(response_22)
+print(response_33)
 
 """
 #================================================================================================================================
