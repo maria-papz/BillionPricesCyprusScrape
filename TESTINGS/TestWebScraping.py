@@ -159,7 +159,7 @@ print(response_33)
 #================================================================================================================================
 print("----------------------------------------------------------------------------------------------------------------------")
 print("Stephanis")
-url = "https://www.stephanis.com.cy/en/products/396845"
+url = "https://www.stephanis.com.cy/en/products/418073"
 
 ## without headers 
 response_0 = requests.get(url)
@@ -237,7 +237,130 @@ response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome12
 print(response_33)
 
 #================================================================================================================================
-# 4. Moto Race
+# 4. Vlachos Tavern
+#================================================================================================================================
+print("----------------------------------------------------------------------------------------------------------------------")
+print("Vlachos Tavern")
+url = "https://vlachostavern.com/menu"
+
+## without headers 
+response_0 = requests.get(url)
+print(response_0)
+
+## with headers 
+header_1 = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36',}
+response_1 = requests.get(url, headers = header_1)
+print(response_1)
+
+header_2 = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36'}
+response_2 = requests.get(url, headers = header_2)
+print(response_2)
+
+header_3 = {"User-Agent": "Mozilla/5.0"}
+response_3 = requests.get(url, headers = header_3)
+print(response_3)
+
+#with httpx.Client(headers = header_3) as client:
+#    response_4 = client.get(url)
+#print(response_4)
+
+print("curl_cffi impersonation")
+response_00 = curl_requests.get(url, impersonate = "chrome120") 
+print(response_00)
+
+response_11 = curl_requests.get(url, headers = header_1, impersonate = "chrome120")
+print(response_11)
+
+response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
+print(response_22)
+
+response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
+print(response_33)
+
+#================================================================================================================================
+# 5. Oasis Tavern
+#================================================================================================================================
+print("----------------------------------------------------------------------------------------------------------------------")
+print("Oasis Fish Tavern")
+url = "https://oasisfishtavern.com/menu"
+
+## without headers 
+response_0 = requests.get(url)
+print(response_0)
+
+## with headers 
+header_1 = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36',}
+response_1 = requests.get(url, headers = header_1)
+print(response_1)
+
+header_2 = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36'}
+response_2 = requests.get(url, headers = header_2)
+print(response_2)
+
+header_3 = {"User-Agent": "Mozilla/5.0"}
+response_3 = requests.get(url, headers = header_3)
+print(response_3)
+
+#with httpx.Client(headers = header_3) as client:
+#    response_4 = client.get(url)
+#print(response_4)
+
+print("curl_cffi impersonation")
+response_00 = curl_requests.get(url, impersonate = "chrome120") 
+print(response_00)
+
+response_11 = curl_requests.get(url, headers = header_1, impersonate = "chrome120")
+print(response_11)
+
+response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
+print(response_22)
+
+response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
+print(response_33)
+
+#================================================================================================================================
+# 6. Plaka Tavern
+#================================================================================================================================
+print("----------------------------------------------------------------------------------------------------------------------")
+print("Plaka Tavern")
+url = "https://plakataverncy.com/menu"
+
+## without headers 
+response_0 = requests.get(url)
+print(response_0)
+
+## with headers 
+header_1 = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36',}
+response_1 = requests.get(url, headers = header_1)
+print(response_1)
+
+header_2 = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36'}
+response_2 = requests.get(url, headers = header_2)
+print(response_2)
+
+header_3 = {"User-Agent": "Mozilla/5.0"}
+response_3 = requests.get(url, headers = header_3)
+print(response_3)
+
+#with httpx.Client(headers = header_3) as client:
+#    response_4 = client.get(url)
+#print(response_4)
+
+print("curl_cffi impersonation")
+response_00 = curl_requests.get(url, impersonate = "chrome120") 
+print(response_00)
+
+response_11 = curl_requests.get(url, headers = header_1, impersonate = "chrome120")
+print(response_11)
+
+response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
+print(response_22)
+
+response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
+print(response_33)
+
+#================================================================================================================================
+# 7. Moto Race
 #================================================================================================================================
 print("----------------------------------------------------------------------------------------------------------------------")
 print("Moto Race")
@@ -278,7 +401,7 @@ response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome12
 print(response_33)
 
 #================================================================================================================================
-# 5. Famous Sports
+# 8. Famous Sports
 #================================================================================================================================
 print("----------------------------------------------------------------------------------------------------------------------")
 print("Famous Sports")
@@ -319,7 +442,7 @@ response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome12
 print(response_33)
 
 #================================================================================================================================
-# 6. Constantinou Jewels
+# 9. Constantinou Jewels
 #================================================================================================================================
 print("----------------------------------------------------------------------------------------------------------------------")
 print("Constantinou Jewels")
@@ -360,7 +483,7 @@ response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome12
 print(response_33)
 
 #================================================================================================================================
-# 7. Remedy
+# 10. Remedy
 #================================================================================================================================
 print("----------------------------------------------------------------------------------------------------------------------")
 print("Remedy")
@@ -401,7 +524,7 @@ response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome12
 print(response_33)
 
 #================================================================================================================================
-# 8. Parga
+# 11. Parga
 #================================================================================================================================
 print("----------------------------------------------------------------------------------------------------------------------")
 print("Parga")
@@ -442,7 +565,7 @@ response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome12
 print(response_33)
 
 #================================================================================================================================
-# 9. Intercity Buses
+# 12. Intercity Buses
 #================================================================================================================================
 print("----------------------------------------------------------------------------------------------------------------------")
 print("Intercity Buses: https://intercity-buses.com/ticket-prices-2/")
@@ -483,7 +606,7 @@ response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome12
 print(response_33)
 
 #================================================================================================================================
-# 10. 24evexia
+# 13. 24evexia
 #================================================================================================================================
 print("----------------------------------------------------------------------------------------------------------------------")
 print("24 evexia")
@@ -524,7 +647,7 @@ response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome12
 print(response_33)
 
 #================================================================================================================================
-# 11. Public
+# 14. Public
 #================================================================================================================================
 print("----------------------------------------------------------------------------------------------------------------------")
 print("Public")
@@ -565,7 +688,7 @@ response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome12
 print(response_33)
 
 #================================================================================================================================
-# 12.1. EOA Nicosia (https://ndlgo.org.cy/)
+# 15.1. EOA Nicosia (https://ndlgo.org.cy/)
 #================================================================================================================================
 print("----------------------------------------------------------------------------------------------------------------------")
 print("Water EOA Nicosia")
@@ -643,7 +766,7 @@ response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome12
 print(response_33)
 
 #================================================================================================================================
-# 12.2. EOA Larnaca (https://eoal.org.cy/)
+# 15.2. EOA Larnaca (https://eoal.org.cy/)
 #================================================================================================================================
 print("----------------------------------------------------------------------------------------------------------------------")
 print("Water EOA Larnaca")
@@ -722,7 +845,7 @@ response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome12
 print(response_33)
 
 #================================================================================================================================
-# 12.3. EOA Limassol (https://eoalemesos.org.cy/)
+# 15.3. EOA Limassol (https://eoalemesos.org.cy/)
 #================================================================================================================================
 print("----------------------------------------------------------------------------------------------------------------------")
 print("Water & Sewerage EOA Limassol")
