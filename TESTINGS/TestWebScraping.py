@@ -769,79 +769,41 @@ print(response_33)
 # 15. Premier Laundry
 #================================================================================================================================
 print("----------------------------------------------------------------------------------------------------------------------")
-print("Premier Laundry: https://premierlaundry.com.cy/wash-dry-fold/")
-url_html = "https://premierlaundry.com.cy/wash-dry-fold/"
+print("Premier Laundry")
+url = "https://premierlaundry.com.cy/?read=products"
 
 ## without headers 
-response_0 = requests.get(url_html)
+response_0 = requests.get(url)
 print(response_0)
 
 ## with headers 
 header_1 = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36',}
-response_1 = requests.get(url_html, headers = header_1)
+response_1 = requests.get(url, headers = header_1)
 print(response_1)
 
 header_2 = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36'}
-response_2 = requests.get(url_html, headers = header_2)
+response_2 = requests.get(url, headers = header_2)
 print(response_2)
 
 header_3 = {"User-Agent": "Mozilla/5.0"}
-response_3 = requests.get(url_html, headers = header_3)
+response_3 = requests.get(url, headers = header_3)
 print(response_3)
 
 #with httpx.Client(headers = header_3) as client:
-#    response_4 = client.get(url_html)
+#    response_4 = client.get(url)
 #print(response_4)
 
 print("curl_cffi impersonation")
-response_00 = curl_requests.get(url_html, impersonate = "chrome120") 
+response_00 = curl_requests.get(url, impersonate = "chrome120") 
 print(response_00)
 
-response_11 = curl_requests.get(url_html, headers = header_1, impersonate = "chrome120")
+response_11 = curl_requests.get(url, headers = header_1, impersonate = "chrome120")
 print(response_11)
 
-response_22 = curl_requests.get(url_html, headers = header_2, impersonate = "chrome120")
+response_22 = curl_requests.get(url, headers = header_2, impersonate = "chrome120")
 print(response_22)
 
-response_33 = curl_requests.get(url_html, headers = header_3, impersonate = "chrome120")
-print(response_33)
-
-#------------------------------------------------------------------------------------------------------------------------------------
-print("Premier Laundry: https://premierlaundry.com.cy/wp-json/premier-laundry/v1/catalogue")
-url_json = "https://premierlaundry.com.cy/wp-json/premier-laundry/v1/catalogue"
-
-## without headers 
-response_0 = requests.get(url_json)
-print(response_0)
-
-## with headers 
-header_1 = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36',}
-response_1 = requests.get(url_json, headers = header_1)
-print(response_1)
-
-header_2 = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36'}
-response_2 = requests.get(url_json, headers = header_2)
-print(response_2)
-
-header_3 = {"User-Agent": "Mozilla/5.0"}
-response_3 = requests.get(url_json, headers = header_3)
-print(response_3)
-
-#with httpx.Client(headers = header_3) as client:
-#    response_4 = client.get(url_json)
-#print(response_4)
-
-print("curl_cffi impersonation")
-response_00 = curl_requests.get(url_json, impersonate = "chrome120") 
-print(response_00)
-
-response_11 = curl_requests.get(url_json, headers = header_1, impersonate = "chrome120")
-print(response_11)
-
-response_22 = curl_requests.get(url_json, headers = header_2, impersonate = "chrome120")
-print(response_22)
-
-response_33 = curl_requests.get(url_json, headers = header_3, impersonate = "chrome120")
+response_33 = curl_requests.get(url, headers = header_3, impersonate = "chrome120")
 print(response_33)
 
 #================================================================================================================================
